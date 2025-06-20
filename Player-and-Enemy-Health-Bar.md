@@ -45,9 +45,9 @@ t - скорость интерполяции где 1 мгновенно а 0 �
 
 API:
 
-`HealthBarRenderer(float hp, float maxHP)` - меняет `fillAmount` красной и жёлтой полоски к текущему проценту HP. (Использовать в `Ubdate`)
+`HealthBarRenderer(float hp, float maxHP)` - постепенно меняет `fillAmount` красной и жёлтой полоски к текущему проценту HP. (Использовать в `Ubdate`)
 
-`UpdateHealthBar(float hp, float maxHP)` - меняет `fillAmount` зелёной полоски к текущему проценту HP. (использовать при изменении HP)
+`UpdateHealthBar(float hp, float maxHP)` - мгновенно меняет `fillAmount` зелёной полоски к текущему проценту HP. (использовать при изменении HP)
 
 `hp` - Текущее HP.
 
