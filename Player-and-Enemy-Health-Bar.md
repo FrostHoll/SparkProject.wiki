@@ -43,6 +43,10 @@ t - скорость интерполяции где 1 мгновенно а 0 �
 
 Класс HealthBar нужно накинуть на игрока или врага. Сам HealthBar ничего не делает, его методы используют другие классы. В нашем случае [View](https://github.com/FrostHoll/SparkProject/blob/main/Assets/Scripts/MVC/View.cs).
 
+Не забудь накинуть 3 Image куда нужно. Как на картинке. LerpSpeeds можно не трогать. Значения там уже установлены. 
+
+![Сни324мок](https://github.com/user-attachments/assets/bf1330b7-a8ea-488b-bbe0-06026f075e43)
+
 API:
 
 `HealthBarRenderer(float hp, float maxHP)` - постепенно меняет `fillAmount` красной и жёлтой полоски к текущему проценту HP. (Использовать в `Ubdate`)
